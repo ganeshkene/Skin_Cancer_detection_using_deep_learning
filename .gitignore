@@ -1,0 +1,27 @@
+# Dataset
+dataset/
+*.zip
+
+# Uploaded Images
+static/uploads/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# TensorFlow Logs
+logs/
+
+# Large Models (Optional)
+*.h5
+*.keras
+
+# Windows
+Thumbs.db
